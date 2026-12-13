@@ -1,0 +1,17 @@
+{
+  "field": "x",
+  "reference": [
+    {},
+    {
+      "x": 0
+    }
+  ],
+  "generated": [
+    {
+      "x": null
+    },
+    {
+      "x": 0
+    }
+  ]
+}
